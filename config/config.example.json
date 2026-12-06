@@ -1,0 +1,6 @@
+{
+  "dominio": "example.edu.br",
+  "administrador": "admin@example.edu.br",
+  "credenciais_conta_servico": "/etc/ws-toolkit/service-account.json",
+  "saida": "./saida"
+}
